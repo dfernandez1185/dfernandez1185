@@ -2,9 +2,7 @@
 
 **Aspiring Systems Administrator — security-minded** · CompTIA **A+ · Network+ · Security+** (in progress)
 
-Certified Spanish medical interpreter transitioning into IT. Student in Hunter Business
-School's Computer Technician / Networking Specialist program. I build and document a home
-lab, repurpose hardware into servers, and write practical study tools.
+Certified Spanish interpreter transitioning into IT, enrolled in Hunter Business School's Computer Technician / Networking Specialist program. Currently building a documented home lab, turning retired hardware into servers, and developing my own CompTIA study apps.
 
 ### Certifications (in progress)
 - CompTIA A+ (220-1201 / 220-1202)
@@ -28,4 +26,4 @@ asset inventory · troubleshooting & documentation
 - Built the **A+ Study Bench** study app (hosted on GitHub Pages)
 - Certified Spanish Interpreter | Translation Services
 
-**Portfolio site:** [dfernandez1185.github.io](https://dfernandez1185.github.io) · **Contact:** [dfernandez.tech@gmail.com](mailto:dfernandez.tech@gmail.com) · [GitHub](https://github.com/dfernandez1185)
+**Portfolio site:** [dferntech.com](https://dferntech.com) · **Contact:** [dfernandez.tech@gmail.com](mailto:dfernandez.tech@gmail.com) · [GitHub](https://github.com/dfernandez1185)
