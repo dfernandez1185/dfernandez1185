@@ -27,4 +27,4 @@ asset inventory · troubleshooting & documentation
 - Built my own CompTIA study apps: [A+ Study Bench](https://dferntech.com/aplus/) · [Network+](https://dferntech.com/netplus/) · [Security+](https://dferntech.com/secplus/)
 - Certified Spanish Interpreter | Translation Services
 
-**Portfolio site:** [dferntech.com](https://dferntech.com) · **Contact:** [dfernandez.tech@gmail.com](mailto:dfernandez.tech@gmail.com) · [GitHub](https://github.com/dfernandez1185)
+**Portfolio site:** [dferntech.com](https://dferntech.com) · **Contact:** [dfernandez.tech@gmail.com](mailto:dfernandez.tech@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-fernandez-2594a5198) · [GitHub](https://github.com/dfernandez1185)
