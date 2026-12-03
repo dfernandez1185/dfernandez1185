@@ -13,7 +13,8 @@ Certified Spanish interpreter transitioning into IT, enrolled in Hunter Business
 | Project | What it shows |
 |---|---|
 | [Hardware Refurb: 24/7 Server Build](https://github.com/dfernandez1185/hardware-refurb-asus-tower) | Teardown, repaste, repurposing hardware for always-on use |
-| Home Lab: Ubuntu Server + Tailscale *(write-up coming soon)* | Headless Linux admin, secure remote access, real troubleshooting |
+| [Desktop Build: AMD Ryzen Lab PC](https://github.com/dfernandez1185/pc-build-hunter) | Compatibility checks, ESD-safe assembly, first boot |
+| [Home Lab: Ubuntu Server + Tailscale](https://github.com/dfernandez1185/homelab-ubuntu-server) | Headless Linux admin, secure remote access, real troubleshooting |
 | Home Lab: Design & Planning *(write-up coming soon)* | Infrastructure design, service roles, network constraints |
 | Data Recovery: Locked Legacy Laptop *(write-up coming soon)* | OS-level access, offline credential reset, a security lesson |
 
