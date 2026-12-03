@@ -24,7 +24,7 @@ secure remote access (Tailscale/WireGuard, SSH) · hardware build & repair ·
 asset inventory · troubleshooting & documentation
 
 ### Also
-- Built the **A+ Study Bench** study app (hosted on GitHub Pages)
+- Built my own CompTIA study apps: [A+ Study Bench](https://dferntech.com/aplus/) · [Network+](https://dferntech.com/netplus/) · [Security+](https://dferntech.com/secplus/)
 - Certified Spanish Interpreter | Translation Services
 
 **Portfolio site:** [dferntech.com](https://dferntech.com) · **Contact:** [dfernandez.tech@gmail.com](mailto:dfernandez.tech@gmail.com) · [GitHub](https://github.com/dfernandez1185)
